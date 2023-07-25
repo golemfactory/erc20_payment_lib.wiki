@@ -40,6 +40,39 @@ Blockchain in high gas state.
 Single transaction with gas limit set low, after deadline
 Effect: Status transaction is stuck - probably due to high gas conditions.
 
+11.
+Wrong nonce (other transaction done in the same moment)
+Effect: Invalid transaction due to wrong nonce.
+
+12.
+Test scenario with cancelling transaction:
+1. Transaction is stuck due to low gas price
+2. Transaction is cancelled and retried (it should be exactly the same transaction)
+Effect: New transaction is send instead of old
+
+
+12.
+Test scenario with cancelling transaction and lowering gas between 1st and 2st step
+1. Transaction is stuck due to low gas price
+2. Transaction is cancelled and retried, but in the middle old transaction is processed
+Effect: New transaction has wrong nonce error, but driver detects that old transaction is processed and succeeded (all token transfers points now to old transaction)
+
+13.
+The same as 12 but with 3 transactions (chaining). Details to be thinked of.
+Test scenario with cancelling transaction and lowering gas between 1st and 2st step
+1. Transaction is stuck due to low gas price
+2. Transaction is cancelled and retried, but in the middle old transaction is processed
+Effect: New transaction has wrong nonce error, but driver detects that old transaction is processed and succeeded (all token transfers points now to old transaction)
+
+14.
+Single transaction wrong nonce (because of external transaction)
+Start two instances at once. 
+Effect: Random one should succeed and other should have invalid transaction due to wrong nonce.
+
+15.
+Load tests (for example 100000 transactions to be processed)
+
+This tests can be preformed in different configurations (for example payments generated during the run)
 
 
 
