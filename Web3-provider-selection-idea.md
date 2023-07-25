@@ -3,7 +3,7 @@
 ```mermaid
 flowchart LR
 
-A[Hard] -->B(Round)
-B --> C
+A[Main provider] -->B(Backup provider)
+
 
 ```
