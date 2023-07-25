@@ -1,7 +1,9 @@
 All tests are run with multi transactions on or off (with exceptions). Check status at the end.
 
 1. test: Single token transfer transaction -> account1
+
 effect: Account1 balance changed accordingly
+
 
 2.
 test: Multiple token transfer transactions to one account (account1)
