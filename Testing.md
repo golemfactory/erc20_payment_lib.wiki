@@ -1,47 +1,21 @@
 All tests are run with multi transactions on or off (with exceptions). Check status at the end.
 
-### 1. 
-test: Single token transfer transaction -> account1
-effect: Account1 balance changed accordingly
+| Test Number | Description | Expected Result | Error Code |
+| ------------- | ------------- | ------------- | ------------- | 
+| 1  | Single token transfer transaction -> account1  | Account1 balance changed accordingly  | TBD |
+| 2  | Multiple token transfer transactions to one account (account1)  | Account1 balance changed accordingly | TBD |
+| 3 | Token transfer to different accounts (without  duplications) | Check accounts balance after finish | TBD |
+| 4 | Multiple token transfers to multiple accounts (with  duplications) | Check accounts balance after finish | TBD |
+| 5 | Single transaction when no gas on account (test can be duplicated with small amount of gas) | Status of the driver is no gas left (with information how much you have and how much you need) | Suggested code eror: ErrorBiedak{msg: "Jesteś biedakiem"} |
+| 6 | Single transaction when no token on account (test can be duplicated with small amount of token) | Status of the driver is no token left. | TBD |
+| 7 | Single transaction that you can not sign (due to missing private key in config) | Status of invalid transaction due to impossiblity of signing it. | TBD |
+| 8 | Transaction with wrong chain id | Status of invalid transaction due to missing chain id in configuration? | TBD |
+| 9 | Transaction to null address | Invalid transaction due to trying to send to zero. | TBD |
+| 10 | Blockchain in high gas state. Single transaction with gas limit set low, after deadline | tatus transaction is stuck - probably due to high gas conditions. | TBD |
+| X | X | X | TBD |
+| X | X | X | TBD |
+| TBD | TBD | TBD | TBD |
 
-### 2.
-test: Multiple token transfer transactions to one account (account1)
-effect: Account1 balance changed accordingly
-
-3.
-test: Token transfer to different accounts (without  duplications)
-effect: Check accounts balance after finish
-
-4.
-test: Multiple token transfers to multiple accounts (with  duplications)
-effect: Check accounts balance after finish
-
-
-5.
-Single transaction when no gas on account (test can be duplicated with small amount of gas)
-Effect: Status of the driver is no gas left (with information how much you have and how much you need)
-Suggested code eror: ErrorBiedak{msg: "Jesteś biedakiem"}
-
-6.
-Single transaction when no token on account (test can be duplicated with small amount of token)
-Effect: Status of the driver is no token left.
-
-7.
-Single transaction that you can not sign (due to missing private key in config)
-Effect: Status of invalid transaction due to impossiblity of signing it.
-
-8.
-Transaction with wrong chain id
-Effect: Status of invalid transaction due to missing chain id in configuration?
-
-9. 
-Transaction to null address
-Effect: Invalid transaction due to trying to send to zero.
-
-10.
-Blockchain in high gas state.
-Single transaction with gas limit set low, after deadline
-Effect: Status transaction is stuck - probably due to high gas conditions.
 
 11.
 Wrong nonce (other transaction done in the same moment)
