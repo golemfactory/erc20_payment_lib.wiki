@@ -4,7 +4,7 @@
 
 | Test Number | Preconditions | Description | Steps | Expected Result | Associated Payment Driver Status |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| 1 | - | Single token transfer | transfer tokens from account `A` to account `B | `A` and `B` balance changes accordingly | TBD |
+| 1 | - | Single token transfer | transfer tokens from account `A` to account `B` | `A` and `B` balance changes accordingly | TBD |
 | 2 | - | Multiple token transfers from `A` to `B` | do `n` times: transfer tokens from `A` to `B` | `A` and B` balance changes accordingly | TBD |
 | 3 | - | Token transfer to different accounts w/o duplicates | do `n` times: transfer tokens from `A` to `Bn` | `A` and `B{1..n}` balances change accordingly | TBD |
 | 4 | - | Multiple token transfers to multiple accounts w/ duplicates | do `n` times: transfer tokens from `A` to `Br(n)` where `r(n)` is not bijective | `A` and all `Br(n)` balances change accordingly | TBD |
