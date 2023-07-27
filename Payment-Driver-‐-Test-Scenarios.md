@@ -1,6 +1,6 @@
 All tests are run with multi transactions on or off (with exceptions). Check status at the end.
 
-| Test Number | Preconditions | Description | Steps | Expected Result | Error Code |
+| Test Number | Preconditions | Description | Steps | Expected Result | Associated Payment Driver Status |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | 1 | TBD | Single token transfer transaction -> account1  | TBD | Account1 balance changed accordingly  | TBD |
 | 2 | TBD | Multiple token transfer transactions to one account (account1)  |TBD | Account1 balance changed accordingly | TBD |
