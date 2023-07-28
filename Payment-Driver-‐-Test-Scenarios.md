@@ -1,4 +1,4 @@
-TODO: JESZCZE DODAĆ TESTY ALLOWANCÓW
+TODO: ADD ALLOWANCE TESTS
 
 * All tests are run with multi transactions on or off (with exceptions). Check status at the end.
 * Most tests execute with implied preconditions -- enough tokens and gas to cover all transactions, and low gas price.
