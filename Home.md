@@ -10,9 +10,9 @@
 journey
     title AI revolution
     section Open AI
-      GitHub Copilot: 5: Human, Gpt
-      Chat GPT 4: 3: Human, Gpt
-      Singularity: 2: Human, Gpt
+      GitHub Copilot: 3: Human, Gpt
+      Chat GPT 4: 4: Human, Gpt
+      Singularity: 5: Human, Gpt
     section AI takes over the world
       Human slaves: 1: Human, Gpt
       Human destroyed: 6: Gpt
