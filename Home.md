@@ -15,5 +15,5 @@ journey
       Singularity: 5: Human, Gpt
     section AI takes over the world
       Human slaves: 1: Human, Gpt
-      Human destroyed: 6: Gpt
+      Human destroyed: 5: Gpt
 ```
