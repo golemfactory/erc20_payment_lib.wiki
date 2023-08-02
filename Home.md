@@ -5,7 +5,7 @@
 * [Payment Driver - Test Scenarios](https://github.com/golemfactory/erc20_payment_lib/wiki/Payment-Driver-%E2%80%90-Test-Scenarios)
 * [Why No Ganache](https://github.com/golemfactory/erc20_payment_lib/wiki/Why-No-Ganache)
 
-## Future exapnsion ;)
+## Mermaid charts :)
 ``` mermaid
 journey
     title AI revolution
