@@ -6,9 +6,9 @@ TODO: ADD ALLOWANCE TESTS
 
 | Test Number | Preconditions | Description | Steps | Expected Result | Associated Payment Driver Status |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| 1 | - | Single token transfer | transfer tokens from account `A` to account `B` | `A` and `B` balance changes accordingly | Ok |
-| 2 | - | Multiple token transfers from `A` to `B` | do `n` times: transfer tokens from `A` to `B` | `A` and `B` balance changes accordingly | Ok |
-| 3 | - | Token transfer to different accounts w/o duplicates | do `n` times: transfer tokens from `A` to `Bn` | `A` and `B{1..n}` balances change accordingly | Ok |
+| 1 | - | Single token transfer | transfer tokens from account `A` to account `B` | `A` and `B` balance changes accordingly | `Ok` |
+| 2 | - | Multiple token transfers from `A` to `B` | do `n` times: transfer tokens from `A` to `B` | `A` and `B` balance changes accordingly | `Ok` |
+| 3 | - | Token transfer to different accounts w/o duplicates | do `n` times: transfer tokens from `A` to `Bn` | `A` and `B{1..n}` balances change accordingly | `Ok` |
 | 4 | - | Multiple token transfers to multiple accounts w/ duplicates | do `n` times: transfer tokens from `A` to `Br(n)` where `r(n)` is not bijective | `A` and all `Br(n)` balances change accordingly | `Ok` |
 | 5 | insufficient gas for transaction | Single transaction when no gas on account | transfer tokens from `A` to `B` | Driver detects insufficient gas for the transaction | `InsufficientGas { needed_est }` |
 | 6 | insufficient token for transaction | Single transaction when no token on account | transfer tokens from `A` to `B` | Driver detects insufficient token for transaction | `InsufficientToken { needed_est }` |
