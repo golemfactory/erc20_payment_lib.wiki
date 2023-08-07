@@ -1,4 +1,5 @@
 
+* [Tests](https://github.com/golemfactory/erc20_payment_lib/wiki/tests)
 
 * [Batching](https://github.com/golemfactory/erc20_payment_lib/wiki/Batching)
 * [Web3 provider switching](https://github.com/golemfactory/erc20_payment_lib/wiki/Web3-Provider-Switching-Idea)
