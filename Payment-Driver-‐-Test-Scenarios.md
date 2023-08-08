@@ -6,7 +6,7 @@ TODO: ADD ALLOWANCE TESTS
 
 | Test Number | Preconditions | Description | Steps | Expected Result | Associated Payment Driver Status |Comments|Link|
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |  
-| 1 | - | Single token transfer | transfer tokens from account `A` to account `B` | `A` and `B` balance changes accordingly | `Ok` |||
+| 1 | - | Single token transfer | transfer tokens from account `A` to account `B` | `A` and `B` balance changes accordingly | `Ok` ||[Link](https://github.com/golemfactory/erc20_payment_lib/blob/tmp_doc/docs/tests/single-erc20-transfer.md)|
 | 2 | - | Multiple token transfers from `A` to `B` | do `n` times: transfer tokens from `A` to `B` | `A` and `B` balance changes accordingly | `Ok` |||
 | 3 | - | Token transfer to different accounts w/o duplicates | do `n` times: transfer tokens from `A` to `Bn` | `A` and `B{1..n}` balances change accordingly | `Ok` |||
 | 4 | - | Multiple token transfers to multiple accounts w/ duplicates | do `n` times: transfer tokens from `A` to `Br(n)` where `r(n)` is not bijective | `A` and all `Br(n)` balances change accordingly | `Ok` |||
@@ -21,7 +21,7 @@ TODO: ADD ALLOWANCE TESTS
 | 13 | gas price is manipulated as part of the test | Stuck transaction's retry is stuck as well, old transaction passes during second retry | Transfer tokens from `A` to `B` -> transaction is stuck due to low gas -> transaction is cancelled (-> gas price increased) -> new transaction is sent with higher gas (-> gas falls and old transaction is accepted) -> new transaction is sent with higher gas | Driver detects the third transaction fails because the previous one passed and reckognizes that the situation is OK, `A` and `B` balance changes accordingly | `Ok` |||
 | 14 | different setup: two instances of the payment driver executing conflicting transactions from one account | Single transaction w/ wrong nonce | Both instances: transfer from `A` to `B` | One instance succeeds, the other detects that the transaction failed due to wrong nonce. `A` and `B` balance changes accordingly | `Ok` |||
 | 15 | - | Load tests (for example 100000 transactions to be processed) | the same as test (4) but with large `n` | `A` and `B{1..n}` balances change accordingly | `Ok` |||
-| 16 | - | Native (non ERC20) token tansfer | transfer native tokens from account `A` to account `B` | `A` and `B` balance changes accordingly | TBD |To be reviewed and extend ||
+| 16 | - | Native (non ERC20) token tansfer | transfer native tokens from account `A` to account `B` | `A` and `B` balance changes accordingly | TBD |To be reviewed and extend |[Link](https://github.com/golemfactory/erc20_payment_lib/blob/tmp_doc/docs/tests/single-gas-transfer.md)|
 | 17 | - | Give limited Approve for ERC20 token to address `X` | TBD | TBD | TBD |To be reviewed and extend||
 | 18 | - | Give unlimited Approve for ERC20 token to address `X`  | TBD | TBD | TBD |To be reviewed and extend||
 | 19 | Approve given to address `X`  | Revoke Approval for ERC20 token from address `X`  | TBD | TBD | TBD |To be reviewed and extend||
