@@ -29,10 +29,8 @@ TODO: ADD ALLOWANCE TESTS
 | 21 | - | Execute TransferFrom to move tokens from address  `B` to address `A`  | TBD | failed due to lack of Approval | TBD |To be extended, review ok||
 | 22 | - | Relay Allowance MetaTransaction | TBD | TBD | TBD |To be extended, review ok||
 | 23 | - | Relay badly signed Allowance MetaTransaction | TBD | failed due to wrong signature | TBD |To be extended, review ok||
-| 24 | Approve given to MultiTransfer Contract Address | Execute golemTransferIndirect to multiple addresses| TBD | TBD | TBD |To be extended, review ok||
-| 25 | Approve given to MultiTransfer Contract Address  | Execute golemTransferDirect to multiple addresses | TBD | TBD | TBD |To be extended, review ok||
-| 26 | Approve given to MultiTransfer Contract Address  | Execute golemTransferDirectPacked to multiple addresses | TBD | TBD | TBD |To be extended, review ok||
-| 27 | Approve given to MultiTransfer Contract Address  | Execute golemTransferIndirectPacked to multiple addresses | TBD | TBD | TBD |To be extended, review ok||
+| 24 | Approve given to MultiTransfer Contract Address  | Execute golemTransferDirectPacked to multiple addresses | TBD | TBD | TBD | Not Packed version of method will not be tested. Test to be extended. Review OK||
+| 25 | Approve given to MultiTransfer Contract Address  | Execute golemTransferIndirectPacked to multiple addresses | TBD | TBD | TBD | Not Packed version of method will not be tested. Test to be extended. Review OK||
 | TBD | TBD | TBD | TBD | TBD | TBD |TBD|TBD|
 
 *Despite these being failure scenarios, they don't actually impact the functioning of the driver and thus should not be communicated as driver status, only logged.
